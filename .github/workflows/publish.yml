@@ -7,10 +7,8 @@ on:
 
 permissions:
     contents: read
-    # GitHub Packages, for org consumers whose .npmrc routes @system-b90 there.
+    # GitHub Packages, for org consumers whose .npmrc routes @ramot-systems-inc there.
     packages: write
-    # npm provenance, and npm trusted publishing when it is configured.
-    id-token: write
 
 jobs:
     publish:
@@ -53,22 +51,21 @@ jobs:
 
             # --ignore-scripts: prepublishOnly would rebuild and retest what
             # the steps above just verified.
-            - name: Point npm at npmjs.org
+            - name: Point npm at GitHub Packages
               uses: actions/setup-node@v6
               with:
                   node-version: "24"
-                  registry-url: https://registry.npmjs.org
+                  registry-url: https://npm.pkg.github.com
+                  scope: "@ramot-systems-inc"
 
-            - name: Publish to npmjs.org (skip if already published)
+            - name: Publish to GitHub Packages (skip if already published)
               run: |
                   name=$(node -p "require('./package.json').name")
                   version=$(node -p "require('./package.json').version")
                   if npm view "$name@$version" version >/dev/null 2>&1; then
-                      echo "$name@$version already on npmjs.org, skipping"
+                      echo "$name@$version already published, skipping"
                   else
-                      npm publish --provenance --access public --ignore-scripts
+                      npm publish --ignore-scripts
                   fi
               env:
-                  # Optional once npm trusted publishing is set up for this
-                  # repo: npm then authenticates through the OIDC token alone.
-                  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+                  NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -14,7 +14,7 @@ import excelts, {
     type Font,
     type Row,
     type Worksheet,
-} from "@system-b90/excelts";
+} from "@ramot-systems-inc/excelts";
 
 const workbook: Workbook = new Workbook();
 const sheet: Worksheet = workbook.addWorksheet("s");

@@ -4,7 +4,7 @@
         "module": "commonjs",
         "moduleResolution": "node10",
         "ignoreDeprecations": "5.0",
-        "paths": { "@system-b90/excelts": ["../.."] }
+        "paths": { "@ramot-systems-inc/excelts": ["../.."] }
     },
     "files": ["node10.ts"]
 }

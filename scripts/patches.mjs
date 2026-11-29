@@ -36,7 +36,7 @@ export const PATCHES = [
                     "  });",
                 ].join("\n"),
                 replace: [
-                    "  // Patched by @system-b90/excelts (scripts/patches.mjs): end the readable",
+                    "  // Patched by @ramot-systems-inc/excelts (scripts/patches.mjs): end the readable",
                     "  // side once every record has been read, not when the input finishes.",
                     "  self._readRecord().then(function() {",
                     "    if (!self._readableState.ended) self.push(null);",
@@ -60,7 +60,7 @@ export const PATCHES = [
                 replace: [
                     "Parse.prototype._readRecord = function () {",
                     "  var self = this;",
-                    "  // Patched by @system-b90/excelts (scripts/patches.mjs): input that ends",
+                    "  // Patched by @ramot-systems-inc/excelts (scripts/patches.mjs): input that ends",
                     "  // cleanly between two records ends the stream instead of failing.",
                     "  return new Promise(function(resolve) {",
                     "    function check() {",

@@ -24,7 +24,7 @@ export function unreachable(name: string): unknown {
   // trap `new`, which is how unzipper would use fstream's Writer.
   function fail(): never {
     throw new Error(
-      `@system-b90/excelts: '${name}' is not bundled. This library never calls it; ` +
+      `@ramot-systems-inc/excelts: '${name}' is not bundled. This library never calls it; ` +
         "if you reached this, please open an issue with the stack trace.",
     );
   }

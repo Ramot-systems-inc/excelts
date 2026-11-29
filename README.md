@@ -1,11 +1,11 @@
-# @system-b90/excelts
+# @ramot-systems-inc/excelts
 
 Read, write and stream Excel spreadsheets (XLSX) and CSV in Node.js — with
 **zero dependencies**. One package, fully typed, works with `import` and
 `require`, and runs inside Next.js server routes as-is.
 
 ```ts
-import { Workbook } from "@system-b90/excelts";
+import { Workbook } from "@ramot-systems-inc/excelts";
 
 const workbook = new Workbook();
 workbook.addWorksheet("Sheet").addRow([ "hello", 42 ]);
@@ -15,15 +15,15 @@ const buffer = await workbook.xlsx.writeBuffer();
 ## Quick Start
 
 ```bash
-npm install @system-b90/excelts
+npm install @ramot-systems-inc/excelts
 ```
 
 ```js
 // ESM
-import excelts, { Workbook, ValueType, stream } from "@system-b90/excelts";
+import excelts, { Workbook, ValueType, stream } from "@ramot-systems-inc/excelts";
 
 // CommonJS
-const excelts = require("@system-b90/excelts");
+const excelts = require("@ramot-systems-inc/excelts");
 ```
 
 Full API documentation: [docs/API.md](docs/API.md).
@@ -69,7 +69,7 @@ Types ship with the package — `Worksheet`, `Cell`, `CellValue`, `Fill`,
 `nodenext` (ESM and CJS), `bundler`, and legacy `node10`.
 
 ```ts
-import { Workbook, type Cell, type Worksheet } from "@system-b90/excelts";
+import { Workbook, type Cell, type Worksheet } from "@ramot-systems-inc/excelts";
 ```
 
 ### Next.js
@@ -79,7 +79,7 @@ builds with Turbopack. No `serverExternalPackages` entry is needed.
 
 ```ts
 // app/export/route.ts
-import { Workbook } from "@system-b90/excelts";
+import { Workbook } from "@ramot-systems-inc/excelts";
 
 export async function GET() {
     const workbook = new Workbook();
@@ -173,7 +173,7 @@ Report vulnerabilities through
 
 ## Versions
 
-`@system-b90/excelts` follows semver. `dist/provenance.json` in every release
+`@ramot-systems-inc/excelts` follows semver. `dist/provenance.json` in every release
 records what it was built from: the esbuild version, the SHA-256 of the bundle,
 every bundled package with its licence, and the patches applied. The build is
 byte-reproducible: `npm ci && npm run build` on a release's tag yields that same
@@ -204,16 +204,15 @@ still matches.
 2. Publish a GitHub release tagged `v<version>`.
 
 `.github/workflows/publish.yml` re-runs every check on the release commit, then
-publishes to GitHub Packages (for consumers whose `.npmrc` routes `@system-b90`
-there) and then to npmjs.org with provenance. GitHub Packages needs nothing
-beyond the workflow's own token, so it works from the first release. npmjs.org
-needs, once:
+publishes to GitHub Packages as `@ramot-systems-inc/excelts`, using only the
+workflow's own token. Consumers route the scope there in `.npmrc`:
 
-- the `system-b90` organisation on npmjs.com, and
-- either an `NPM_TOKEN` repository secret (an npm automation token with publish
-  rights to the scope) or npm trusted publishing configured for this repository
-  and `publish.yml`. Trusted publishing can only be set up once the package
-  exists, so the first release needs the token.
+```ini
+@ramot-systems-inc:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
+`@system-b90/excelts` is deprecated.
 
 ## License
 

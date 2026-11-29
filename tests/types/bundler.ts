@@ -8,8 +8,8 @@ import {
     type CellValue,
     type Row,
     type Worksheet,
-} from "@system-b90/excelts";
-import excelts from "@system-b90/excelts";
+} from "@ramot-systems-inc/excelts";
+import excelts from "@ramot-systems-inc/excelts";
 
 // `Workbook` reads as both the class and the instance type, as it did there.
 export async function build(): Promise<Workbook> {
