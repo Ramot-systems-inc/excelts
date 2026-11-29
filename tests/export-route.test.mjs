@@ -7,7 +7,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { Workbook } from "@system-b90/excelts";
+import { Workbook } from "@ramot-systems-inc/excelts";
 
 /** Builds a workbook using every surface an export route relies on. */
 function buildProbeWorkbook() {

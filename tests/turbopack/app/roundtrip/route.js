@@ -2,7 +2,7 @@
 // running inside a Turbopack server bundle rather than plain Node.
 import { Readable } from "node:stream";
 
-import { Workbook, stream } from "@system-b90/excelts";
+import { Workbook, stream } from "@ramot-systems-inc/excelts";
 
 export const dynamic = "force-dynamic";
 

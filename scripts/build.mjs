@@ -1,6 +1,6 @@
 /*
  * Name: build.mjs
- * Purpose: Builds @system-b90/excelts -- the library in src/ and its whole
+ * Purpose: Builds @ramot-systems-inc/excelts -- the library in src/ and its whole
  *          dependency tree -- as one self-contained, zero-dependency bundle.
  * Created: 2026-10-23
  * Author: Michael K. Steinberg

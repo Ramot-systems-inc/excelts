@@ -1,5 +1,5 @@
 // Default import: the whole API as one namespace.
-import excelts from "@system-b90/excelts";
+import excelts from "@ramot-systems-inc/excelts";
 
 export const dynamic = "force-dynamic";
 

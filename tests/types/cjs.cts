@@ -1,7 +1,7 @@
 // CommonJS consumer under `module: nodenext`: resolves the `require`
 // condition, dist/index.d.cts.
-import excelts = require("@system-b90/excelts");
-import { Workbook, type Worksheet } from "@system-b90/excelts";
+import excelts = require("@ramot-systems-inc/excelts");
+import { Workbook, type Worksheet } from "@ramot-systems-inc/excelts";
 
 const workbook: excelts.Workbook = new excelts.Workbook();
 const sheet: Worksheet = new Workbook().addWorksheet("s");

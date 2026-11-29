@@ -1,16 +1,16 @@
 {
-    "name": "@system-b90/excelts",
+    "name": "@ramot-systems-inc/excelts",
     "version": "1.0.0",
     "description": "Read, write and stream Excel spreadsheets (XLSX) and CSV in Node.js. Zero dependencies, fully typed.",
     "license": "MIT",
     "author": "System-B90",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/System-B90/excelts.git"
+        "url": "git+https://github.com/Ramot-systems-inc/excelts.git"
     },
-    "homepage": "https://github.com/System-B90/excelts#readme",
+    "homepage": "https://github.com/Ramot-systems-inc/excelts#readme",
     "bugs": {
-        "url": "https://github.com/System-B90/excelts/issues"
+        "url": "https://github.com/Ramot-systems-inc/excelts/issues"
     },
     "keywords": [
         "excel",
@@ -24,7 +24,7 @@
         "typescript"
     ],
     "publishConfig": {
-        "access": "public"
+        "registry": "https://npm.pkg.github.com"
     },
     "engines": {
         "node": ">=20"

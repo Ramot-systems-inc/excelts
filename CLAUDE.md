@@ -9,7 +9,7 @@ departs from them.
 ## What excelts is
 
 A spreadsheet library (XLSX read/write/stream, CSV) with zero runtime dependencies,
-published as `@system-b90/excelts` to **npmjs.org** (public) and GitHub Packages. The
+published as `@ramot-systems-inc/excelts` to **npmjs.org** (public) and GitHub Packages. The
 library is TypeScript under `src/` (strict; `npm test` typechecks first); `scripts/build.mjs`
 bundles `src/index.ts` with the libraries it uses (`archiver`, `jszip`, `unzipper`, `saxes`, `fast-csv`, `dayjs`, `uuid`, `readable-stream`
 — exact-pinned devDependencies) into `dist/index.cjs`. README.md describes the package;

@@ -1,9 +1,9 @@
 # API reference
 
 ```js
-import excelts from "@system-b90/excelts";            // ESM, default export
-import { Workbook, ValueType } from "@system-b90/excelts"; // ESM, named exports
-const excelts = require("@system-b90/excelts");        // CommonJS
+import excelts from "@ramot-systems-inc/excelts";            // ESM, default export
+import { Workbook, ValueType } from "@ramot-systems-inc/excelts"; // ESM, named exports
+const excelts = require("@ramot-systems-inc/excelts");        // CommonJS
 ```
 
 The examples below use the default export, `excelts`. Every API is also a named
