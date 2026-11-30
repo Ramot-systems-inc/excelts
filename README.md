@@ -169,7 +169,7 @@ advisories, with the reason each one cannot be reached, live in
 | [GHSA-w5hq-g745-h8pq](https://github.com/advisories/GHSA-w5hq-g745-h8pq) | `uuid@8.3.2` | The missing bounds check is in `v3`/`v5`/`v6` with a caller-supplied buffer; this library only calls `v4()`. |
 
 Report vulnerabilities through
-[GitHub security advisories](https://github.com/System-B90/excelts/security/advisories/new).
+[GitHub security advisories](https://github.com/Ramot-systems-inc/excelts/security/advisories/new).
 
 ## Versions
 

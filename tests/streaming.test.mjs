@@ -18,7 +18,7 @@ import { bundle, FIXED_DATE, snapshot, withTempDir, zipEntryNames } from "./help
 /** Writes a streamed workbook with every feature the streaming writer supports. */
 async function streamWorkbook(excel, options) {
     const workbook = new excel.stream.xlsx.WorkbookWriter({ useStyles: true, useSharedStrings: true, ...options });
-    workbook.creator = "System-B90";
+    workbook.creator = "Ramot Systems Inc";
     workbook.created = FIXED_DATE;
     workbook.modified = FIXED_DATE;
 
