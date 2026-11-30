@@ -1,9 +1,9 @@
 {
     "name": "@ramot-systems-inc/excelts",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Read, write and stream Excel spreadsheets (XLSX) and CSV in Node.js. Zero dependencies, fully typed.",
     "license": "MIT",
-    "author": "System-B90",
+    "author": "Ramot Systems Inc",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/Ramot-systems-inc/excelts.git"

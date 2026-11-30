@@ -7,13 +7,13 @@ import { FIXED_DATE, PNG } from "./helpers.mjs";
 /** A workbook touching every documented XLSX feature. */
 export function kitchenSink(excel) {
     const workbook = new excel.Workbook();
-    workbook.creator = "System-B90";
+    workbook.creator = "Ramot Systems Inc";
     workbook.lastModifiedBy = "tests";
     workbook.created = FIXED_DATE;
     workbook.modified = FIXED_DATE;
     workbook.lastPrinted = FIXED_DATE;
     workbook.title = "Kitchen sink";
-    workbook.company = "System-B90";
+    workbook.company = "Ramot Systems Inc";
     workbook.calcProperties.fullCalcOnLoad = true;
     workbook.views = [ { x: 0, y: 0, width: 10000, height: 20000, firstSheet: 0, activeTab: 0, visibility: "visible" } ];
 
