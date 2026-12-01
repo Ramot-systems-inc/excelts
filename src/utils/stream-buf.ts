@@ -372,6 +372,8 @@ class StreamBuf {
     if (!this.paused && this.buffers.length) {
       this.end();
     }
+    // Like stream.pipe(): archiver 8 pipes each source into a PassThrough and uses what pipe() returns.
+    return destination;
   }
   unpipe(destination: any) {
     // remove destination from pipe list
@@ -389,6 +391,14 @@ class StreamBuf {
 }
 
 Object.setPrototypeOf(StreamBuf.prototype, Stream.Duplex.prototype);
+
+// Duplex's `readable`/`writable` getters read the base state its constructor
+// would have set up, so on a StreamBuf they report a closed stream. archiver 8
+// (via is-stream) refuses a source that looks closed, so say it is open.
+Object.defineProperties(StreamBuf.prototype, {
+  readable: { get: () => true, configurable: true },
+  writable: { get: () => true, configurable: true },
+});
 
 // The inherited half of the interface: everything Duplex offers that StreamBuf does not itself replace.
 interface StreamBuf
