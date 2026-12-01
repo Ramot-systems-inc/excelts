@@ -65,8 +65,8 @@ Everything is exported both as a named export and from the default export:
 | `ValueType`, `FormulaType`, `RelationshipType`, `DocumentType`, `ReadingOrder`, `ErrorValue` | Enums |
 
 Types ship with the package — `Worksheet`, `Cell`, `CellValue`, `Fill`,
-`Borders` and the rest — and resolve under every TypeScript module mode:
-`nodenext` (ESM and CJS), `bundler`, and legacy `node10`.
+`Borders` and the rest — and resolve under TypeScript's module modes:
+`nodenext` (ESM and CJS) and `bundler`.
 
 ```ts
 import { Workbook, type Cell, type Worksheet } from "@ramot-systems-inc/excelts";
