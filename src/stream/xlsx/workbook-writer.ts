@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import Archiver from "archiver";
+import { ZipArchive } from "archiver";
 
 import StreamBuf from "../../utils/stream-buf";
 
@@ -65,7 +65,7 @@ class WorkbookWriter {
     this.media = [];
     this.commentRefs = [];
 
-    this.zip = Archiver('zip', this.zipOptions);
+    this.zip = new ZipArchive(this.zipOptions);
     if (options.stream) {
       this.stream = options.stream;
     } else if (options.filename) {
