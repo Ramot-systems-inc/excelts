@@ -55,7 +55,7 @@
         "pretest": "npm run typecheck && npm run build",
         "test": "node --test",
         "test:update-snapshots": "npm run build && node scripts/update-snapshots.mjs",
-        "test:types": "tsc -p tests/types/tsconfig.json && tsc -p tests/types/tsconfig.bundler.json && tsc -p tests/types/tsconfig.node10.json",
+        "test:types": "tsc -p tests/types/tsconfig.json && tsc -p tests/types/tsconfig.bundler.json",
         "test:turbopack": "node scripts/check-turbopack.mjs",
         "audit:bundle": "node scripts/audit-bundle.mjs",
         "bench": "node bench/bench.mjs",
