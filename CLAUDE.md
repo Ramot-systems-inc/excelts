@@ -1,9 +1,7 @@
 # CLAUDE.md — excelts
 
-Org-wide conventions (repo list, package scopes, git workflow, commit format, CI secrets)
-live in
-[Ramot-systems-inc/.github CLAUDE.md](https://github.com/Ramot-systems-inc/.github/blob/main/CLAUDE.md).
-This file covers what's specific to excelts — including the two places it deliberately
+Org-wide rules live in the maintainers' workspace [`CLAUDE.md`](../CLAUDE.md), loaded
+automatically when this repo is cloned there. This file covers what's specific to excelts — including the two places it deliberately
 departs from them.
 
 ## What excelts is
@@ -49,6 +47,5 @@ explicit assertion so the snapshot is known to cover something.
 
 ## Git
 
-Commit format: `Vibe-<PastTenseVerb> <description>` (e.g. `Vibe-Fixed`, `Vibe-Added`). No
-`feat:`/`fix:`/`chore:` prefixes. Changes that add no new feature may be committed and pushed directly to `master`; new features go on a feature branch + PR.
+Changes that add no new feature may be committed and pushed directly to `master`; new features go on a feature branch + PR.
 Bump the package version deliberately before releasing — consumers pin exact versions.
