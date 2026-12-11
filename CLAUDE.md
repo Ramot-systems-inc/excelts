@@ -50,5 +50,5 @@ explicit assertion so the snapshot is known to cover something.
 ## Git
 
 Commit format: `Vibe-<PastTenseVerb> <description>` (e.g. `Vibe-Fixed`, `Vibe-Added`). No
-`feat:`/`fix:`/`chore:` prefixes. Never commit directly to `master` — feature branch + PR.
+`feat:`/`fix:`/`chore:` prefixes. Changes that add no new feature may be committed and pushed directly to `master`; new features go on a feature branch + PR.
 Bump the package version deliberately before releasing — consumers pin exact versions.
