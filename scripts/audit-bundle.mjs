@@ -25,11 +25,7 @@ import { fileURLToPath } from "node:url";
  * is a decision someone made after reading how src/ uses the package;
  * remove it once the bundled version is no longer affected.
  */
-const REVIEWED = {
-    "GHSA-w5hq-g745-h8pq":
-        "uuid: the missing bounds check is in v3/v5/v6 with a caller-supplied buffer. " +
-        "src/ only ever calls v4() with no arguments (src/xlsx/xform/sheet/cf-ext/cf-rule-ext-xform.ts).",
-};
+const REVIEWED = {};
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const provenance = JSON.parse(readFileSync(join(ROOT, "dist", "provenance.json"), "utf8"));

@@ -35,7 +35,7 @@ const require = createRequire(join(ROOT, "package.json"));
  * library never takes. Stubbed out of the bundle -- see
  * src/shims/unreachable.ts for each one and why.
  */
-const UNREACHABLE = [ "buffers", "chainsaw", "fstream", "glob", "readdir-glob" ];
+const UNREACHABLE = [ "@aws-sdk/client-s3", "fs-extra", "glob", "readdir-glob" ];
 
 /** Patch ids actually applied, so a patch whose module stopped loading fails the build. */
 const applied = new Set();

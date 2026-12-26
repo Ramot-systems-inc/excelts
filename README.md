@@ -123,13 +123,12 @@ regression test that fails without it.
 | Module | Pulled in by | What happens instead |
 | --- | --- | --- |
 | `tmp` | the streaming reader's temp files | **Replaced** by a ~100-line shim covering exactly what the reader uses. Temp files go under `os.tmpdir()/excelts-*`, owner-only, and are removed as soon as each worksheet is read. |
-| `fstream` | unzipper's `Extract()` / `Open.directory()` | Stubbed: never called. |
+| `fs-extra` | unzipper's `Extract()` and extracting a directory | Stubbed: never called. |
+| `@aws-sdk/client-s3` | unzipper's `Open.s3_v3()` | Stubbed: never called, and not installed. |
 | `glob`, `readdir-glob` | archiver's `directory()` / `glob()` | Stubbed: never called. |
-| `buffers`, `chainsaw` | `binary`'s stream parser | Stubbed: unzipper only uses `binary.parse()`. |
 
-`tmp` and the first three stubbed modules make Turbopack trace every file
-around the bundle into a Next.js standalone build. `buffers` declares no
-licence at all, so it cannot ship in an open-source bundle. A stub loads
+`tmp`, `fs-extra`, `glob` and `readdir-glob` make Turbopack trace every file
+around the bundle into a Next.js standalone build. A stub loads
 harmlessly but throws a clear error, naming the module, if anything ever calls
 it — the [shim sources](src/shims/) explain each in detail.
 
