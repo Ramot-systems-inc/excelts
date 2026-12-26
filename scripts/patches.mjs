@@ -26,13 +26,13 @@ export const PATCHES = [
             {
                 // End the output once every record is read, not when the input finishes.
                 find: [
-                    "  self.on('finish',function() {",
+                    "  self.on('finish', function() {",
                     "    self.emit('end');",
                     "    self.emit('close');",
                     "  });",
                     "  self._readRecord().catch(function(e) {",
                     "    if (!self.__emittedError || self.__emittedError !== e)",
-                    "      self.emit('error',e);",
+                    "      self.emit('error', e);",
                     "  });",
                 ].join("\n"),
                 replace: [
@@ -54,12 +54,13 @@ export const PATCHES = [
                 // throw.
                 find: [
                     "Parse.prototype._readRecord = function () {",
-                    "  var self = this;",
+                    "  const self = this;",
+                    "",
                     "  return self.pull(4).then(function(data) {",
                 ].join("\n"),
                 replace: [
                     "Parse.prototype._readRecord = function () {",
-                    "  var self = this;",
+                    "  const self = this;",
                     "  // Patched by @ramot-systems-inc/excelts (scripts/patches.mjs): input that ends",
                     "  // cleanly between two records ends the stream instead of failing.",
                     "  return new Promise(function(resolve) {",

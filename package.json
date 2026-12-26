@@ -75,7 +75,7 @@
         "readable-stream": "3.6.2",
         "saxes": "5.0.1",
         "typescript": "^5.9.3",
-        "unzipper": "0.10.14",
+        "unzipper": "0.12.5",
         "uuid": "14.0.3"
     }
 }

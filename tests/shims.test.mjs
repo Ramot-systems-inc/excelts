@@ -76,16 +76,16 @@ describe("tmp shim", () => {
 });
 
 describe("unreachable stub", () => {
-    const stub = unreachable("fstream");
+    const stub = unreachable("fs-extra");
 
     it("loads, and lets dependencies read properties at load time", () => {
-        // unzipper does `require("fstream").Writer` when it is loaded.
+        // A dependency may do `require("fs-extra").Something` when it is loaded.
         assert.equal(typeof stub.Writer, "function");
         assert.equal(stub.__esModule, false);
     });
 
     it("throws, naming the module, the moment anything is used", () => {
-        const expected = /'fstream' is not bundled/;
+        const expected = /'fs-extra' is not bundled/;
         assert.throws(() => stub(), expected);
         assert.throws(() => new stub.Writer(), expected);
         assert.throws(() => stub.Reader({ path: "." }), expected);
